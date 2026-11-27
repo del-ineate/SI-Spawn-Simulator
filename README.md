@@ -1,9 +1,7 @@
 Source code for SI Spawn Simulator.
 
 Requirements:
-Python 3.12
-tkinter
-pygame
+Python 3.12, tkinter, pygame
 
 Compiled app available free on the Microsoft Store: 
 https://apps.microsoft.com/detail/9mxbb976wwct?hl=en-US&gl=AU&ocid=pdpshare
